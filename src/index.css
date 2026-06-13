@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Reset & Body styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background-color: #0a0608;
+  color: #ffffff;
+  font-family: 'Imprima', sans-serif;
+  scrollbar-gutter: stable;
+}
+
+/* Custom bobUp Keyframes */
+@keyframes bobUp {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-bobUp {
+  animation: bobUp 1.8s ease-in-out infinite;
+}
